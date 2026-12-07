@@ -2,6 +2,7 @@ import { useStore } from '@/store';
 import { Sidebar } from '@/components/layout/Sidebar';
 import { Topbar } from '@/components/layout/Topbar';
 import { Toasts } from '@/components/ui/Toasts';
+import { InstallBanner } from '@/components/layout/InstallBanner';
 import { DashboardPage } from '@/pages/DashboardPage';
 import { RequestsPage } from '@/pages/RequestsPage';
 import { RequestDetailPage } from '@/pages/RequestDetailPage';
@@ -49,6 +50,7 @@ export function App() {
         <main className="flex-1 px-4 sm:px-6 py-6 pb-24 lg:pb-6">{content}</main>
       </div>
       <Toasts />
+      <InstallBanner />
     </div>
   );
 }
