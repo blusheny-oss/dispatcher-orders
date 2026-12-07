@@ -1,4 +1,18 @@
-skills/
+# Зависимости
 node_modules/
-db/
-nohup.out
+
+# Сборка
+dist/
+
+# Скиллы и системные папки песочницы
+skills/
+
+# Локальные файлы и логи
+dev.log
+*.log
+.env
+.env.*
+!.env.example
+
+# Системные файлы
+.DS_Store
